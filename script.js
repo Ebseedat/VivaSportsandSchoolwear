@@ -441,4 +441,23 @@
       if (e.key === "ArrowRight") step(1);
     });
   }
+
+  /* ------------------------------------------------------------------------
+     8. Dynamic Footer Copyright Year
+     ------------------------------------------------------------------------ */
+  const yearEls = document.querySelectorAll("[data-current-year]");
+  if (yearEls.length > 0) {
+    let currentYear = String(new Date().getFullYear());
+    try {
+      currentYear = new Intl.DateTimeFormat("en-ZA", {
+        timeZone: "Africa/Johannesburg",
+        year: "numeric",
+      }).format(new Date());
+    } catch {
+      // Fallback to local year
+    }
+    yearEls.forEach((el) => {
+      el.textContent = currentYear;
+    });
+  }
 })();
