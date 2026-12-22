@@ -4,78 +4,278 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery</title>
-    <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <link rel="stylesheet" href="Home.css">
+    <title>Gallery — Viva Sports and School Wear</title>
+    <meta name="description"
+        content="Browse school footwear and in-store stock photos from Viva Sports and School Wear in Florida, Roodepoort.">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Home.css">
 </head>
 
 <body>
-    <nav class="navbar sticky-top navbar-expand-lg bg-dark navbar-dark"> ">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="/index.html">Viva Sports and School wear</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
-                aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarScroll">
-                <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="/index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link text-white" href="/Contact.html">Contact us</a>
-                    </li>
+    <div class="scroll-progress" aria-hidden="true">
+        <div class="scroll-progress__bar"></div>
+    </div>
 
-                    <li class="nav-item">
-                        <a class="nav-link text-white" href="Schools/Schools.html">Schools</a>
-                    </li>
+    <header class="site-header" id="site-header">
+        <div class="container site-header__inner">
+            <a href="index.html" class="brand-mark" aria-label="Viva Sports and School Wear Home">
+                <span class="brand-mark__badge" aria-hidden="true">VS</span>
+                <span class="brand-mark__text">
+                    <span class="brand-mark__name">Viva Sports</span>
+                    <span class="brand-mark__sub">&amp; School Wear</span>
+                </span>
+            </a>
 
-                    <li class="nav-item">
-                        <a class="nav-link text-white" href="Brands.html">Brands</a>
-                    </li>
+            <nav class="primary-nav" aria-label="Main navigation">
+                <a class="primary-nav__link" href="index.html">Home</a>
+                <a class="primary-nav__link" href="Schools/Schools.html">Schools</a>
+                <a class="primary-nav__link" href="Brands.html">Brands</a>
+                <a class="primary-nav__link is-active" aria-current="page" href="Gallery.html">Gallery</a>
+                <a class="primary-nav__link" href="Contact.html">Contact us</a>
+            </nav>
 
-                    <li class="nav-item">
-                        <a class="nav-link text-white" href="Gallery.html">Gallery</a>
-                    </li>
-                </ul>
+            <div class="header-actions">
+                <a class="phone-chip" href="tel:0116727562" id="header-call-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    <span>011 672 7562</span>
+                </a>
+
+                <button class="menu-toggle" type="button" id="menu-toggle" aria-label="Open navigation menu"
+                    aria-expanded="false" aria-controls="mobile-drawer">
+                    <span class="menu-toggle__bar"></span>
+                    <span class="menu-toggle__bar"></span>
+                    <span class="menu-toggle__bar"></span>
+                </button>
             </div>
         </div>
-    </nav>
-    <!-- Gallery -->
-    <div class="row">
-        <div class="col-lg-4 col-md-12 mb-4 mb-lg-0 pt-3 ">
-            <img src="images/Scooterimage.png" class="w-100 shadow-1-strong rounded mb-4" alt="Scooter" />
+    </header>
 
-            <img src="images/vivasuperga.jpeg" class="w-100 shadow-1-strong rounded mb-4 pt-5" alt="viva" />
-        </div>
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+        <div class="mobile-drawer__backdrop"></div>
+        <aside class="mobile-drawer__panel" aria-label="Mobile navigation">
+            <nav class="mobile-drawer__links">
+                <a class="mobile-drawer__link" href="index.html">Home <span aria-hidden="true">→</span></a>
+                <a class="mobile-drawer__link" href="Schools/Schools.html">Schools <span aria-hidden="true">→</span></a>
+                <a class="mobile-drawer__link" href="Brands.html">Brands <span aria-hidden="true">→</span></a>
+                <a class="mobile-drawer__link is-active" href="Gallery.html">Gallery <span aria-hidden="true">→</span></a>
+                <a class="mobile-drawer__link" href="Contact.html">Contact us <span aria-hidden="true">→</span></a>
+            </nav>
+            <div class="mobile-drawer__meta">
+                <div><strong>The Hwy, Florida, Roodepoort, 1709</strong></div>
+                <a class="btn btn--primary btn--sm" href="tel:0116727562">Call 011 672 7562</a>
+            </div>
+        </aside>
+    </div>
 
-        <div class="col-lg-4 mb-4 mb-lg-0 pt-3 ">
-            <img src="images/supergabox.jpeg" class="w-100 shadow-1-strong rounded mb-4" alt="supergabox" />
+    <main>
+        <section class="page-hero">
+            <div class="container page-hero__inner">
+                <div class="hero-enter">
+                    <div class="eyebrow">Store Lookbook</div>
+                    <h1 class="page-hero__title">Gallery</h1>
+                    <p class="page-hero__desc">A closer look at our school footwear range and stacked shelves in-store.
+                        Click any image to inspect it up close.</p>
+                </div>
+                <div class="page-hero__stat hero-enter" style="--enter-delay: 120ms;">
+                    <span class="page-hero__stat-num">6</span>
+                    <span class="page-hero__stat-label">Featured Photos</span>
+                </div>
+            </div>
+        </section>
 
-            <img src="images/AmmoImage.png" class="w-100 shadow-1-strong rounded mb-4" alt="Ammo" />
-        </div>
+        <section class="section section--tight" data-filter-root>
+            <div class="container">
+                <div class="toolbar">
+                    <div class="filter-pills" role="group" aria-label="Filter gallery images">
+                        <button class="filter-pill is-active" type="button" data-filter-value="all"
+                            aria-pressed="true">All Photos</button>
+                        <button class="filter-pill" type="button" data-filter-value="footwear"
+                            aria-pressed="false">School Footwear</button>
+                        <button class="filter-pill" type="button" data-filter-value="instore"
+                            aria-pressed="false">In-Store Stock</button>
+                    </div>
+                    <div class="results-meta" style="margin-bottom: 0;" data-filter-count data-noun="photos"
+                        data-singular="photo">Showing 6 of 6 photos</div>
+                </div>
 
-        <div class="col-lg-4 mb-4 mb-lg-0 pt-3 ">
-            <img src="images/DollyImage.png" class="w-100 shadow-1-strong rounded mb-4" alt="Dolly" />
+                <div class="gallery-grid">
+                    <button class="gallery-card gallery-card--studio" type="button" data-filter-item
+                        data-lightbox-trigger data-name="Scooter School Shoe" data-group="footwear"
+                        data-src="images/Scooterimage.png" data-title="Scooter — Classic Lace-Up School Shoe"
+                        data-reveal>
+                        <div class="gallery-card__media">
+                            <img class="gallery-card__img" src="images/Scooterimage.png" alt="Scooter" loading="lazy">
+                            <span class="gallery-card__zoom" aria-hidden="true">⤢</span>
+                        </div>
+                        <div class="gallery-card__caption">
+                            <span class="gallery-card__title">Scooter</span>
+                            <span class="gallery-card__meta">School Footwear</span>
+                        </div>
+                    </button>
 
-            <img src="images/tomybox.jpeg" class="w-100 shadow-1-strong rounded mb-4 pt-5" alt="Tomybox" />
+                    <button class="gallery-card gallery-card--studio" type="button" data-filter-item
+                        data-lightbox-trigger data-name="Ammo School Shoe" data-group="footwear"
+                        data-src="images/AmmoImage.png" data-title="Ammo — Derby Leather School Shoe" data-reveal
+                        data-reveal-delay="70">
+                        <div class="gallery-card__media">
+                            <img class="gallery-card__img" src="images/AmmoImage.png" alt="Ammo" loading="lazy">
+                            <span class="gallery-card__zoom" aria-hidden="true">⤢</span>
+                        </div>
+                        <div class="gallery-card__caption">
+                            <span class="gallery-card__title">Ammo</span>
+                            <span class="gallery-card__meta">School Footwear</span>
+                        </div>
+                    </button>
+
+                    <button class="gallery-card gallery-card--studio" type="button" data-filter-item
+                        data-lightbox-trigger data-name="Dolly School Shoe" data-group="footwear"
+                        data-src="images/DollyImage.png" data-title="Dolly — T-Bar Buckle School Shoe" data-reveal
+                        data-reveal-delay="140">
+                        <div class="gallery-card__media">
+                            <img class="gallery-card__img" src="images/DollyImage.png" alt="Dolly" loading="lazy">
+                            <span class="gallery-card__zoom" aria-hidden="true">⤢</span>
+                        </div>
+                        <div class="gallery-card__caption">
+                            <span class="gallery-card__title">Dolly</span>
+                            <span class="gallery-card__meta">School Footwear</span>
+                        </div>
+                    </button>
+
+                    <button class="gallery-card" type="button" data-filter-item data-lightbox-trigger
+                        data-name="Viva Superga Wall" data-group="instore" data-src="images/vivasuperga.jpeg"
+                        data-title="Superga — Full Size Run In-Store" data-reveal>
+                        <div class="gallery-card__media">
+                            <img class="gallery-card__img" src="images/vivasuperga.jpeg" alt="viva" loading="lazy">
+                            <span class="gallery-card__zoom" aria-hidden="true">⤢</span>
+                        </div>
+                        <div class="gallery-card__caption">
+                            <span class="gallery-card__title">Superga In-Store Wall</span>
+                            <span class="gallery-card__meta">In-Store Stock</span>
+                        </div>
+                    </button>
+
+                    <button class="gallery-card" type="button" data-filter-item data-lightbox-trigger
+                        data-name="Superga Boxed" data-group="instore" data-src="images/supergabox.jpeg"
+                        data-title="Superga — Black Canvas Classic" data-reveal data-reveal-delay="70">
+                        <div class="gallery-card__media">
+                            <img class="gallery-card__img" src="images/supergabox.jpeg" alt="supergabox" loading="lazy">
+                            <span class="gallery-card__zoom" aria-hidden="true">⤢</span>
+                        </div>
+                        <div class="gallery-card__caption">
+                            <span class="gallery-card__title">Superga Boxed Pair</span>
+                            <span class="gallery-card__meta">In-Store Stock</span>
+                        </div>
+                    </button>
+
+                    <button class="gallery-card" type="button" data-filter-item data-lightbox-trigger
+                        data-name="Tomy Takkies Boxes" data-group="instore" data-src="images/tomybox.jpeg"
+                        data-title="Tomy Takkies — Stocked in Multiple Colourways" data-reveal data-reveal-delay="140">
+                        <div class="gallery-card__media">
+                            <img class="gallery-card__img" src="images/tomybox.jpeg" alt="Tomybox" loading="lazy">
+                            <span class="gallery-card__zoom" aria-hidden="true">⤢</span>
+                        </div>
+                        <div class="gallery-card__caption">
+                            <span class="gallery-card__title">Tomy Takkies Range</span>
+                            <span class="gallery-card__meta">In-Store Stock</span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--tight" style="padding-top: 0;">
+            <div class="container">
+                <div class="cta-band" data-reveal>
+                    <div>
+                        <h2 class="cta-band__title">Try them on in-store in Florida</h2>
+                        <p class="cta-band__desc">Visit us at The Hwy, Florida, Roodepoort, 1709 for personal shoe
+                            fittings and full uniform kitting.</p>
+                    </div>
+                    <div class="cta-band__actions">
+                        <a class="btn btn--accent" href="Contact.html">Visit &amp; Directions</a>
+                        <a class="btn btn--secondary" href="Brands.html">See All Brands</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="gallery-lightbox" data-lightbox role="dialog" aria-modal="true" aria-hidden="true"
+        aria-label="Image preview">
+        <div class="lightbox__dialog">
+            <div class="lightbox__bar">
+                <div>
+                    <div class="lightbox__title" data-lightbox-title></div>
+                    <div class="lightbox__counter" data-lightbox-counter></div>
+                </div>
+                <div class="lightbox__controls">
+                    <button class="lightbox__btn" type="button" data-lightbox-prev aria-label="Previous photo">←</button>
+                    <button class="lightbox__btn" type="button" data-lightbox-next aria-label="Next photo">→</button>
+                    <button class="lightbox__btn" type="button" data-lightbox-close aria-label="Close preview">✕</button>
+                </div>
+            </div>
+            <div class="lightbox__stage">
+                <img class="lightbox__img" src="" alt="" data-lightbox-img>
+            </div>
         </div>
     </div>
-    <!-- Gallery -->
 
-    <footer class="bg-dark text-white text-center py-3">
+    <footer class="site-footer">
         <div class="container">
-            <p class="mb-0">© 2026 Viva Sports & School Wear. All Rights Reserved.</p>
-            <p class="mb-0">Designed with ❤️ by Viva Sports and School wear Team</p>
-        </div>
+            <div class="site-footer__top">
+                <div>
+                    <div class="site-footer__brand">Viva Sports &amp; School Wear</div>
+                    <p class="site-footer__blurb">Setting new standards of service excellence — premium school
+                        uniforms, footwear, and sportswear in Florida, Roodepoort.</p>
+                </div>
 
+                <div>
+                    <div class="site-footer__heading">Navigate</div>
+                    <ul class="site-footer__list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="Schools/Schools.html">Schools</a></li>
+                        <li><a href="Brands.html">Brands</a></li>
+                        <li><a href="Gallery.html">Gallery</a></li>
+                        <li><a href="Contact.html">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="site-footer__heading">Trading Hours</div>
+                    <p class="site-footer__text">
+                        Mon–Thu: 9am - 4pm<br>
+                        Friday: 9am - 12pm, 2pm - 4pm<br>
+                        Saturday: 9am - 1pm
+                    </p>
+                </div>
+
+                <div>
+                    <div class="site-footer__heading">Visit &amp; Call</div>
+                    <p class="site-footer__text">
+                        The Hwy, Florida, Roodepoort, 1709<br>
+                        <a href="tel:0116727562" style="color: #ffffff; font-weight: 600;">011 672 7562</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="site-footer__bottom">
+                <p>© 2026 Viva Sports &amp; School Wear. All Rights Reserved.</p>
+                <p>Designed with ❤️ by Viva Sports and School wear Team</p>
+            </div>
+        </div>
     </footer>
+
+    <script src="script.js" defer></script>
 </body>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
 </html>
